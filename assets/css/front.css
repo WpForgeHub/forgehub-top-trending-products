@@ -1,0 +1,236 @@
+.wpfh-ttp-wrap {
+	--wpfh-ttp-bg: #0f172a;
+	--wpfh-ttp-surface: #1e293b;
+	--wpfh-ttp-text: #f8fafc;
+	--wpfh-ttp-muted: #cbd5e1;
+	--wpfh-ttp-accent: #38bdf8;
+	--wpfh-ttp-radius: 12px;
+	--wpfh-ttp-cols: 3;
+
+	background: var(--wpfh-ttp-bg);
+	color: var(--wpfh-ttp-text);
+	border: 1px solid rgba(148, 163, 184, 0.22);
+	border-radius: var(--wpfh-ttp-radius);
+	padding: 20px;
+	box-sizing: border-box;
+	font-family: inherit;
+}
+
+.wpfh-ttp-scheme-light {
+	border-color: #e2e8f0;
+	box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}
+
+.wpfh-ttp-header {
+	margin-bottom: 16px;
+}
+
+.wpfh-ttp-kicker {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--wpfh-ttp-accent);
+	margin-bottom: 6px;
+}
+
+.wpfh-ttp-heading {
+	margin: 0 0 4px;
+	font-size: 1.15rem;
+	line-height: 1.3;
+	font-weight: 700;
+	color: var(--wpfh-ttp-text);
+}
+
+.wpfh-ttp-subheading {
+	margin: 0;
+	font-size: 0.875rem;
+	line-height: 1.45;
+	color: var(--wpfh-ttp-muted);
+}
+
+.wpfh-ttp-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.wpfh-ttp-layout-cards-grid .wpfh-ttp-list {
+	display: grid;
+	grid-template-columns: repeat(var(--wpfh-ttp-cols), minmax(0, 1fr));
+	gap: 16px;
+}
+
+.wpfh-ttp-layout-compact-pills .wpfh-ttp-list {
+	gap: 8px;
+}
+
+.wpfh-ttp-item {
+	background: var(--wpfh-ttp-surface);
+	border: 1px solid rgba(148, 163, 184, 0.16);
+	border-radius: calc(var(--wpfh-ttp-radius) - 2px);
+	padding: 12px;
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.wpfh-ttp-item:hover {
+	border-color: var(--wpfh-ttp-accent);
+	transform: translateY(-1px);
+}
+
+.wpfh-ttp-layout-cards-grid .wpfh-ttp-item {
+	flex-direction: column;
+}
+
+.wpfh-ttp-thumb-link {
+	position: relative;
+	display: block;
+	flex-shrink: 0;
+	width: 64px;
+	height: 64px;
+	border-radius: 8px;
+	overflow: hidden;
+	background: rgba(15, 23, 42, 0.35);
+	text-decoration: none;
+}
+
+.wpfh-ttp-layout-cards-grid .wpfh-ttp-thumb-link {
+	width: 100%;
+	height: 160px;
+}
+
+.wpfh-ttp-thumb {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.wpfh-ttp-thumb-placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	font-weight: 700;
+	font-size: 0.9rem;
+	color: var(--wpfh-ttp-accent);
+}
+
+.wpfh-ttp-rank {
+	position: absolute;
+	top: 4px;
+	left: 4px;
+	background: #0f172a;
+	color: #f8fafc;
+	font-size: 11px;
+	font-weight: 700;
+	line-height: 1;
+	padding: 3px 6px;
+	border-radius: 999px;
+	border: 1px solid rgba(248, 250, 252, 0.25);
+}
+
+.wpfh-ttp-rank-inline {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 24px;
+	padding: 2px 6px;
+	border-radius: 999px;
+	background: #0f172a;
+	color: #f8fafc;
+	font-size: 11px;
+	font-weight: 700;
+	margin-right: 6px;
+}
+
+.wpfh-ttp-body {
+	flex: 1;
+	min-width: 0;
+}
+
+.wpfh-ttp-title-row {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-bottom: 4px;
+}
+
+.wpfh-ttp-title {
+	color: var(--wpfh-ttp-text);
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 0.95rem;
+	line-height: 1.35;
+}
+
+.wpfh-ttp-title:hover,
+.wpfh-ttp-title:focus {
+	color: var(--wpfh-ttp-accent);
+	text-decoration: underline;
+}
+
+.wpfh-ttp-excerpt {
+	margin: 4px 0 8px;
+	font-size: 0.825rem;
+	line-height: 1.45;
+	color: var(--wpfh-ttp-muted);
+}
+
+.wpfh-ttp-meta {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	font-size: 0.825rem;
+	color: var(--wpfh-ttp-muted);
+	margin-bottom: 6px;
+}
+
+.wpfh-ttp-price {
+	font-weight: 700;
+	color: var(--wpfh-ttp-text);
+}
+
+.wpfh-ttp-rating {
+	font-weight: 600;
+	color: var(--wpfh-ttp-accent);
+}
+
+.wpfh-ttp-cta {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	font-size: 0.825rem;
+	font-weight: 600;
+	color: var(--wpfh-ttp-accent);
+	text-decoration: none;
+}
+
+.wpfh-ttp-cta:hover,
+.wpfh-ttp-cta:focus {
+	text-decoration: underline;
+}
+
+.wpfh-ttp-empty {
+	padding: 14px;
+	border-radius: 8px;
+	background: #f8fafc;
+	color: #334155;
+	border: 1px solid #cbd5e1;
+	font-size: 0.9rem;
+}
+
+@media (max-width: 782px) {
+	.wpfh-ttp-layout-cards-grid .wpfh-ttp-list {
+		grid-template-columns: 1fr;
+	}
+}
