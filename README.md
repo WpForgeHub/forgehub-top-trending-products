@@ -2,7 +2,7 @@
 
 # ForgeHub Top Trending Products
 
-![Version](https://img.shields.io/badge/Version-1.0.0-0ea5e9?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.0.1-0ea5e9?style=flat-square)
 ![License](https://img.shields.io/badge/License-GPLv2%20or%20later-10b981?style=flat-square)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-818cf8?style=flat-square)
 ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-38bdf8?style=flat-square)

@@ -4,7 +4,7 @@ Tags: woocommerce, trending products, popular products, sidebar widget, shortcod
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,9 @@ Yes. Select and reorder pinned products under **Settings > Top Trending Products
 1. Admin settings panel with ranking mode, pinned product manager, design controls, and live ranking preview.
 
 == Changelog ==
+
+= 1.0.1 =
+* Standardize Upgrade to Pro links to canonical `#pricing` product URL.
 
 = 1.0.0 =
 * Initial stable release with composite WooCommerce trend scoring, manual product pinning, customizable layouts and palettes, shortcode, block, classic widget, and transient caching.

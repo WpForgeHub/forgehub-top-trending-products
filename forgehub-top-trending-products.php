@@ -3,7 +3,7 @@
  * Plugin Name:       ForgeHub Top Trending Products
  * Plugin URI:        https://wpforgehub.com/product/top-trending-products/
  * Description:       Display top trending WooCommerce products anywhere with composite trend scoring, manual pinning, customizable sidebar and grid layouts, and zero bloat.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            WPForgeHub
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WPFH_TTP_VERSION', '1.0.0' );
+define( 'WPFH_TTP_VERSION', '1.0.1' );
 define( 'WPFH_TTP_FILE', __FILE__ );
 define( 'WPFH_TTP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'WPFH_TTP_URL', plugin_dir_url( __FILE__ ) );
@@ -88,6 +88,10 @@ if ( ! function_exists( 'wpfh_ttp_fs' ) ) {
 					public function is_plan( $plan ) {
 						// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
 						return (bool) apply_filters( 'fs_is_plan__forgehub-top-trending-products', false, $plan );
+					}
+
+					public function get_upgrade_url() {
+						return 'https://wpforgehub.com/product/top-trending-products/#pricing';
 					}
 				};
 			}
