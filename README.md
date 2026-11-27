@@ -35,6 +35,14 @@ Display top trending WooCommerce products anywhere in your blog sidebars, templa
 [forgehub_trending_products limit="4" layout="sidebar-list" color_scheme="dark" heading="Top Trending Products"]
 ```
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Top Trending Products WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-top-trending-products` to `/wp-content/plugins/`.
